@@ -40,7 +40,7 @@ Also: [EOS Delivery System](https://github.com/JamieP-205/eos-delivery-system), 
 
 ## Currently
 
-Studying Java this semester, and working on an Agile project in a team of five. Starting a part-time weekend Retail Assistant role at Primark Belfast on 14 November 2026.
+Studying Java this semester, and working on an Agile project in a team of five. Working weekends as a Retail Assistant at Primark Belfast until January 2027.
 
 I run [Ringpull](https://ringpull.app), a Shopify app that adds Ireland's drinks deposit to shop checkouts. It went live on the [Shopify App Store](https://apps.shopify.com/ringpull-deposit-return) on 2 December 2026. The code is private.
 
@@ -48,7 +48,7 @@ NexusDesk 0.2.2 is public, with browser access, a downloadable demo and a code w
 
 ## Skills
 
-HTML, CSS, JavaScript, Node.js, Python, C#, SQL, Flask, SQLAlchemy, Excel, Git and GitHub, Netlify, Cloudflare Workers and Playwright.
+HTML, CSS, JavaScript, Node.js, Python, Java, C#, SQL, Flask, SQLAlchemy, Excel, Git and GitHub, Netlify, Cloudflare Workers and Playwright.
 
 ---
 
