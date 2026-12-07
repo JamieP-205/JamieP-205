@@ -34,9 +34,20 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 <sub>Java and Spring Boot helpdesk based on my brief for a fictional company. Tickets, equipment records and three account roles, with SQL transactions and automated tests. <a href="https://github.com/JamieP-205/NexusDesk/releases/tag/v0.2.2">Download the local demo</a> · <a href="https://nexusdesk-demo-1tl6.onrender.com">Try in browser</a> · <a href="https://jamieparr.dev/projects/nexusdesk/">Case study and video</a></sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/JamieP-205/log-watch"><img src="images/log-watch.webp" alt="log-watch terminal summary flagging a brute-force login, 404 scanning bursts, probe paths and the sqlmap and Nikto scanners in a sample access log"></a><br>
+<b><a href="https://github.com/JamieP-205/log-watch">log-watch</a></b><br>
+<sub>Reads a web server's access log and picks out the attacks: brute-force logins, 404 scanning bursts, probe paths like /.env and /wp-admin, and scanner tools. Python; 35 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/JamieP-205/eos-delivery-system"><img src="images/eos.png" alt="EOS Delivery System form with sample package, customer and delivery details and a generated invoice"></a><br>
+<b><a href="https://github.com/JamieP-205/eos-delivery-system">EOS Delivery System</a></b><br>
+<sub>A C# Windows Forms app based on my SRC coursework, with delivery quotes, invoice export and print preview. <a href="https://github.com/JamieP-205/eos-delivery-system">Code</a></sub>
+</td>
+</tr>
 </table>
 
-Also: [EOS Delivery System](https://github.com/JamieP-205/eos-delivery-system), a C# Windows Forms app based on my SRC coursework, with delivery quotes, invoice export and print preview.
 
 ## Currently
 
