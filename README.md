@@ -12,7 +12,7 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://coastinternetradio.com"><img src="images/coast.webp" alt="Coast Internet Radio home page"></a><br>
+<a href="https://coastinternetradio.com"><img src="images/coast-2026-12.webp" alt="Coast Internet Radio home page"></a><br>
 <b><a href="https://coastinternetradio.com">Coast Internet Radio</a></b><br>
 <sub>Website for a radio station in Newry: live player, now playing with album covers, a searchable songs page, and an editor so the presenter updates the site himself. JavaScript, 11 Netlify Functions, Cloudflare Workers. Rebuilt in October 2026 and redesigned in November. <a href="https://github.com/JamieP-205/coast-radio">Code</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
 </td>
