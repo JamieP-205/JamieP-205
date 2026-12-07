@@ -14,24 +14,24 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 <td width="50%" valign="top">
 <a href="https://coastinternetradio.com"><img src="images/coast.webp" alt="Coast Internet Radio home page"></a><br>
 <b><a href="https://coastinternetradio.com">Coast Internet Radio</a></b><br>
-<sub>Website for a radio station in Newry: live player, now playing with album covers, and an editor so the presenter updates the site himself. JavaScript, nine Netlify Functions, Cloudflare Workers. Rebuilt in October 2026. <a href="https://github.com/JamieP-205/coast-radio">Code</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
+<sub>Website for a radio station in Newry: live player, now playing with album covers, and an editor so the presenter updates the site himself. JavaScript, 11 Netlify Functions, Cloudflare Workers. Rebuilt in October 2026. <a href="https://github.com/JamieP-205/coast-radio">Code</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/coast-requests"><img src="images/requests.webp" alt="Coast Requests board with three sample requests waiting"></a><br>
 <b><a href="https://github.com/JamieP-205/coast-requests">Coast Requests</a></b><br>
-<sub>A request board that puts song requests into one list, available as a public demo. Python, Flask, SQLAlchemy; 38 pytest tests run on every push. <a href="https://jamieparr.dev/projects/coast-internet-radio/">Case study</a></sub>
+<sub>A request board that puts song requests into one list, available as a public demo. Python, Flask, SQLAlchemy; 39 pytest tests run on every push. <a href="https://coast-requests-demo.onrender.com">Try the demo</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://jamieparr.dev/projects/nexusdesk/"><img src="https://raw.githubusercontent.com/JamieP-205/NexusDesk/main/docs/screenshots/dashboard.png" alt="NexusDesk helpdesk dashboard with fictional ticket totals and workload charts"></a><br>
-<b><a href="https://github.com/JamieP-205/NexusDesk">NexusDesk</a></b><br>
-<sub>Java and Spring Boot helpdesk based on my brief for a fictional company. Tickets, equipment records and three account roles, with SQL transactions and automated tests. <a href="https://github.com/JamieP-205/NexusDesk/releases/tag/v0.2.2">Download the local demo</a> · <a href="https://nexusdesk-demo-1tl6.onrender.com">Try in browser</a> · <a href="https://jamieparr.dev/projects/nexusdesk/">Case study and video</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://jamiep-205.github.io/armagh-weather-analysis/"><img src="images/armagh.png" alt="Charts of Armagh temperature, rainfall, sunshine and frost from 1853 to 2021"></a><br>
 <b><a href="https://github.com/JamieP-205/armagh-weather-analysis">Armagh Weather Analysis</a></b><br>
 <sub>Excel and Python analysis of 2,028 monthly weather records. Charts and CSV downloads, with checks for missing readings and incomplete years. <a href="https://jamiep-205.github.io/armagh-weather-analysis/">View the report</a> · <a href="https://jamieparr.dev/projects/armagh-weather-analysis/">Case study</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://jamieparr.dev/projects/nexusdesk/"><img src="https://raw.githubusercontent.com/JamieP-205/NexusDesk/main/docs/screenshots/dashboard.png" alt="NexusDesk helpdesk dashboard with fictional ticket totals and workload charts"></a><br>
+<b><a href="https://github.com/JamieP-205/NexusDesk">NexusDesk</a></b><br>
+<sub>Java and Spring Boot helpdesk based on my brief for a fictional company. Tickets, equipment records and three account roles, with SQL transactions and automated tests. <a href="https://github.com/JamieP-205/NexusDesk/releases/tag/v0.2.2">Download the local demo</a> · <a href="https://nexusdesk-demo-1tl6.onrender.com">Try in browser</a> · <a href="https://jamieparr.dev/projects/nexusdesk/">Case study and video</a></sub>
 </td>
 </tr>
 </table>
