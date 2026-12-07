@@ -38,7 +38,7 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/log-watch"><img src="images/log-watch.webp" alt="log-watch terminal summary flagging a brute-force login, 404 scanning bursts, probe paths and the sqlmap and Nikto scanners in a sample access log"></a><br>
 <b><a href="https://github.com/JamieP-205/log-watch">log-watch</a></b><br>
-<sub>Reads a web server's access log and picks out the attacks: brute-force logins, 404 scanning bursts, probe paths like /.env and /wp-admin, and scanner tools. Python; 35 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
+<sub>Picks out attacks on a web server: brute-force logins, 404 scanning bursts, probe paths like /.env and /wp-admin, and scanner tools. Reads Apache and nginx logs, or watches my own Cloudflare-hosted sites live. Python; 56 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/eos-delivery-system"><img src="images/eos.png" alt="EOS Delivery System form with sample package, customer and delivery details and a generated invoice"></a><br>
