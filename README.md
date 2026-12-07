@@ -36,9 +36,9 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/JamieP-205/log-watch"><img src="images/log-watch.webp" alt="log-watch dashboard replaying a sample access log, with requests per site and alerts for a brute-force login, 404 scanning bursts, probe paths and the sqlmap and Nikto scanners"></a><br>
+<a href="https://github.com/JamieP-205/log-watch"><img src="images/log-watch.webp" alt="log-watch Overview in demo mode: a 24 hour chart for each of six sites, two Act now incidents, top sources and connection health, all with made-up documentation IPs"></a><br>
 <b><a href="https://github.com/JamieP-205/log-watch">log-watch</a></b><br>
-<sub>Picks out attacks on a web server: brute-force logins, 404 scanning bursts, probe paths like /.env and /wp-admin, and scanner tools. Reads Apache and nginx logs, and a local Flask dashboard watches my own Cloudflare-hosted sites live, with alerts as they happen. Python and Flask; 74 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
+<sub>An always-on security monitor for my own sites. It reads every request to six Cloudflare Workers live, groups what it finds into incidents, sorts them into Act now, Worth a look and Background noise, explains each one in plain English, and only notifies for the ones that matter. Also checks Apache and nginx logs. Python, Flask and SQLite; 155 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/eos-delivery-system"><img src="images/eos.png" alt="EOS Delivery System form with sample package, customer and delivery details and a generated invoice"></a><br>
