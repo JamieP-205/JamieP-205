@@ -33,21 +33,22 @@ Run from the repo root. Each render takes a few minutes.
    ```
 
 3. Scale the frames down and join them into animated WebPs. Needs ffmpeg
-   (`winget install ffmpeg`). The `premultiply`/`unpremultiply` pair stops the
-   bird edges picking up dark fringes when scaled, and `lutrgb` rounds the
-   transparency to 16 levels, which halves the file size with no visible change.
-   Each one takes about ten seconds.
+   (`winget install ffmpeg`). `select` keeps every other frame, so the image
+   plays at 15 fps. The `premultiply`/`unpremultiply` pair stops the bird edges
+   picking up dark fringes when scaled, and `lutrgb` rounds the transparency to
+   six levels, which cuts the file size with no visible change. Each one takes
+   about a minute.
 
    ```bash
-   ffmpeg -y -framerate 30 -i header/frames-dark/%04d.png -vf "premultiply=inplace=1,scale=900:300:flags=lanczos,unpremultiply=inplace=1,format=rgba,lutrgb=a='round(val/17)*17'" -pix_fmt bgra -loop 0 -c:v libwebp_anim -q:v 85 -compression_level 4 header/murmuration-dark.webp
+   ffmpeg -y -framerate 30 -i header/frames-dark/%04d.png -vf "select='not(mod(n\,2))',setpts=N/(15*TB),premultiply=inplace=1,scale=900:300:flags=lanczos,unpremultiply=inplace=1,format=rgba,lutrgb=a='round(val/51)*51'" -r 15 -pix_fmt bgra -loop 0 -c:v libwebp_anim -q:v 80 -compression_level 4 header/murmuration-dark.webp
    ```
 
    ```bash
-   ffmpeg -y -framerate 30 -i header/frames-light/%04d.png -vf "premultiply=inplace=1,scale=900:300:flags=lanczos,unpremultiply=inplace=1,format=rgba,lutrgb=a='round(val/17)*17'" -pix_fmt bgra -loop 0 -c:v libwebp_anim -q:v 85 -compression_level 4 header/murmuration-light.webp
+   ffmpeg -y -framerate 30 -i header/frames-light/%04d.png -vf "select='not(mod(n\,2))',setpts=N/(15*TB),premultiply=inplace=1,scale=900:300:flags=lanczos,unpremultiply=inplace=1,format=rgba,lutrgb=a='round(val/51)*51'" -r 15 -pix_fmt bgra -loop 0 -c:v libwebp_anim -q:v 80 -compression_level 4 header/murmuration-light.webp
    ```
 
-4. Check the sizes: expect about 5 MB each. If one is much bigger, re-run step 2
-   with `--fps 24`.
+4. Check the sizes: expect about 1.5 to 1.7 MB each. The first frame shows the
+   formed name, so the header reads "Jamie Parr" even before it starts moving.
 
 5. Delete the frame folders before committing; `.gitignore` already excludes them.
 
