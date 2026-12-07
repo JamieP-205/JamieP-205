@@ -3,7 +3,7 @@
   <img src="header/murmuration-light.webp" alt="Jamie Parr" width="100%">
 </picture>
 
-Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month placement in software, web development or IT from summer 2027.
+Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month software or web development placement from summer 2027. I built and maintain Coast Internet Radio's website and run Ringpull, an app on the Shopify App Store.
 
 **Portfolio:** [jamieparr.dev](https://jamieparr.dev) · [jamieparr205@gmail.com](mailto:jamieparr205@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jamie-parr-tech) · [CV](https://jamieparr.dev/uploads/Jamie-Parr-CV.pdf)
 
@@ -48,7 +48,9 @@ NexusDesk 0.2.2 is public, with browser access, a downloadable demo and a code w
 
 ## Skills
 
-HTML, CSS, JavaScript, Node.js, Python, Java, C#, SQL, Flask, SQLAlchemy, Excel, Git and GitHub, Netlify, Cloudflare Workers and Playwright.
+**Languages:** Python, Java, JavaScript, HTML, CSS, SQL, C#<br>
+**Frameworks and libraries:** Flask, SQLAlchemy, Jinja, jQuery, Windows Forms<br>
+**Tools and platforms:** Node.js, Git, GitHub Actions, pytest, SQLite, Netlify, Cloudflare Workers, Playwright, Excel
 
 ---
 
