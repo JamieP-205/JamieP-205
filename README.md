@@ -3,7 +3,7 @@
   <img src="header/murmuration-light.webp" alt="Jamie Parr" width="100%">
 </picture>
 
-Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month software or web development placement from summer 2027. I wrote the first version of Coast Internet Radio's website and still maintain it and run Ringpull, an app on the Shopify App Store.
+Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month software or web development placement from summer 2027. I wrote the first version of Coast Internet Radio’s website with some AI help and still maintain it. I also run Ringpull, an app on the Shopify App Store.
 
 **Portfolio:** [jamieparr.dev](https://jamieparr.dev) · [jamieparr205@gmail.com](mailto:jamieparr205@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jamie-parr-tech) · [CV](https://jamieparr.dev/uploads/Jamie-Parr-CV.pdf)
 
