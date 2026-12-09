@@ -3,13 +3,13 @@
   <img src="header/murmuration-light.webp" alt="Jamie Parr" width="100%">
 </picture>
 
-Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month software or web development placement from summer 2027. I built and maintain Coast Internet Radio's website and run Ringpull, an app on the Shopify App Store.
+Second-year Computing Technologies student at Ulster University in Belfast, looking for a 12-month software or web development placement from summer 2027. I wrote the first version of Coast Internet Radio's website and still maintain it and run Ringpull, an app on the Shopify App Store.
 
 **Portfolio:** [jamieparr.dev](https://jamieparr.dev) · [jamieparr205@gmail.com](mailto:jamieparr205@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jamie-parr-tech) · [CV](https://jamieparr.dev/uploads/Jamie-Parr-CV.pdf)
 
 ## How I work
 
-I use AI tools, mainly Claude Code, as part of how I plan, build, test and review software. It is built into my workflow, and it lets me ship projects beyond what I could write unaided. I set the brief, make the decisions, and review and test what comes back, and I am learning to understand the code behind each project. The projects here are AI-assisted. NexusDesk's README says exactly who built what, and Coast, Coast Requests and log-watch have their own notes on how I used AI.
+I use AI tools, mainly Claude Code, to help plan, build, test and review projects. It’s part of my development workflow and helps me take on projects beyond what I could build on my own. I set the requirements, make design decisions and test what gets built.
 
 ## Projects
 
@@ -35,7 +35,7 @@ I use AI tools, mainly Claude Code, as part of how I plan, build, test and revie
 <td width="50%" valign="top">
 <a href="https://jamieparr.dev/projects/nexusdesk/"><img src="https://raw.githubusercontent.com/JamieP-205/NexusDesk/main/docs/screenshots/dashboard.png" alt="NexusDesk helpdesk dashboard with fictional ticket totals and workload charts"></a><br>
 <b><a href="https://github.com/JamieP-205/NexusDesk">NexusDesk</a></b><br>
-<sub>Java and Spring Boot helpdesk based on my brief for a fictional company. Tickets, equipment records and three account roles, with SQL transactions and automated tests. <a href="https://github.com/JamieP-205/NexusDesk/releases/tag/v0.2.2">Download the local demo</a> · <a href="https://nexusdesk-demo-1tl6.onrender.com">Try in browser</a> · <a href="https://jamieparr.dev/projects/nexusdesk/">Case study and video</a></sub>
+<sub>Java and Spring Boot helpdesk based on a brief I wrote for a fictional company. Codex and Claude wrote the application code. Tickets, equipment records and three account roles, with SQL transactions and automated tests. <a href="https://github.com/JamieP-205/NexusDesk/releases/tag/v0.2.2">Download the local demo</a> · <a href="https://nexusdesk-demo-1tl6.onrender.com">Try in browser</a> · <a href="https://jamieparr.dev/projects/nexusdesk/">Case study and video</a></sub>
 </td>
 </tr>
 <tr>
