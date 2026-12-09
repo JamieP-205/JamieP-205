@@ -7,6 +7,10 @@ Second-year Computing Technologies student at Ulster University in Belfast, look
 
 **Portfolio:** [jamieparr.dev](https://jamieparr.dev) · [jamieparr205@gmail.com](mailto:jamieparr205@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jamie-parr-tech) · [CV](https://jamieparr.dev/uploads/Jamie-Parr-CV.pdf)
 
+## How I work
+
+I use AI tools, mainly Claude Code, as part of how I plan, build, test and review software. It is built into my workflow, and it lets me ship projects beyond what I could write unaided. I set the brief, make the decisions, and review and test what comes back, and I am learning to understand the code behind each project. Some projects here are mostly AI-written, NexusDesk most of all, and its README says who built what.
+
 ## Projects
 
 <table>
