@@ -18,12 +18,12 @@ I use AI tools, mainly Claude Code, to help plan, build, test and review project
 <td width="50%" valign="top">
 <a href="https://coastinternetradio.com"><img src="images/coast-2026-12.webp" alt="Coast Internet Radio home page"></a><br>
 <b><a href="https://coastinternetradio.com">Coast Internet Radio</a></b><br>
-<sub>Website for a radio station in Newry: live player, now playing with album covers, a searchable songs page, and an editor so the presenter updates the site himself. JavaScript, 11 Netlify Functions, Cloudflare Workers. Rebuilt in October 2026 and redesigned in November. <a href="https://github.com/JamieP-205/coast-radio">Code</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
+<sub>Website for a radio station in Newry: live player, now playing with album covers, a searchable songs page, and an editor so the presenter updates the site himself. JavaScript, 11 Netlify Functions, Cloudflare Workers. Rebuilt in October 2026 and redesigned in November. <a href="https://github.com/JamieP-205/coast-radio">Code</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">Case study</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/coast-requests"><img src="images/requests.webp" alt="Coast Requests board with three sample requests waiting"></a><br>
 <b><a href="https://github.com/JamieP-205/coast-requests">Coast Requests</a></b><br>
-<sub>A request board that puts song requests into one list, available as a public demo. Python, Flask, SQLAlchemy; 39 pytest tests run on every push. <a href="https://coast-requests-demo.onrender.com">Try the demo</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">case study</a></sub>
+<sub>A request board that puts song requests into one list, available as a public demo. Python, Flask, SQLAlchemy; 39 pytest tests run on every push. <a href="https://coast-requests-demo.onrender.com">Try the demo</a> · <a href="https://jamieparr.dev/projects/coast-internet-radio/">Case study</a></sub>
 </td>
 </tr>
 <tr>
@@ -42,7 +42,7 @@ I use AI tools, mainly Claude Code, to help plan, build, test and review project
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/log-watch"><img src="images/log-watch.webp" alt="log-watch Overview in demo mode: a 24 hour chart for each of six sites, two Act now incidents, top sources and connection health, all with made-up documentation IPs"></a><br>
 <b><a href="https://github.com/JamieP-205/log-watch">log-watch</a></b><br>
-<sub>An always-on security monitor for my own sites. It reads every request to six Cloudflare Workers live, groups what it finds into incidents, sorts them into Act now, Worth a look and Background noise, explains each one in plain English, and only notifies for the ones that matter. Also checks Apache and nginx logs. Python, Flask and SQLite; 155 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
+<sub>An always-on security monitor for my own sites. It reads every request to six Cloudflare Workers live, groups what it finds into incidents, sorts them into Act now, Worth a look and Background noise, explains each one in plain English, and only notifies for the ones that matter. Also checks Apache and nginx logs. Python, Flask and SQLite; 163 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/eos-delivery-system"><img src="images/eos.png" alt="EOS Delivery System form with sample package, customer and delivery details and a generated invoice"></a><br>
