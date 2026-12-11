@@ -45,6 +45,13 @@ I use AI tools, mainly Claude Code, to help plan, build, test and review project
 <sub>An always-on security monitor for my own sites. It reads every request to six Cloudflare Workers live, groups what it finds into incidents, sorts them into Act now, Worth a look and Background noise, explains each one in plain English, and only notifies for the ones that matter. Also checks Apache and nginx logs. Python, Flask and SQLite; 163 pytest tests run on every push. <a href="https://github.com/JamieP-205/log-watch">Code</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/JamieP-205/netwatch"><img src="images/netwatch.webp" alt="NetWatch Overview in demo mode with made-up devices, addresses and network names"></a><br>
+<b><a href="https://github.com/JamieP-205/netwatch">NetWatch</a></b><br>
+<sub>The network half of log-watch. Watches my home Wi-Fi and the devices on it, blocked connection attempts at the firewall and which of my laptop's protections are switched on, and explains each alert in plain English. Python and Flask, with a demo mode that uses made-up devices and addresses. <a href="https://github.com/JamieP-205/netwatch">Code</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/JamieP-205/eos-delivery-system"><img src="images/eos.png" alt="EOS Delivery System form with sample package, customer and delivery details and a generated invoice"></a><br>
 <b><a href="https://github.com/JamieP-205/eos-delivery-system">EOS Delivery System</a></b><br>
 <sub>A C# Windows Forms app based on my SRC coursework, with delivery quotes, invoice export and print preview. <a href="https://github.com/JamieP-205/eos-delivery-system">Code</a></sub>
